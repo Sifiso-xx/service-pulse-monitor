@@ -1,0 +1,23 @@
+{
+  "name": "service-pulse-monitor",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Small teams need a simple way to know whether important APIs are up, slow, or failing before users complain.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "graduate-portfolio",
+    "software-engineering",
+    "cloud",
+    "devops"
+  ],
+  "author": "Sifisokuhle Mavundla",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
